@@ -16,6 +16,8 @@
 
 > **Community licensing:** the current `main` development line is licensed as a combined work under **AGPL-3.0-only** together with the applicable WAIT additional terms in [ADDITIONAL_TERMS.md](ADDITIONAL_TERMS.md). Community interactive interfaces containing covered WAIT material must preserve the reasonable visible **Powered by WAIT** attribution. Source published through commit `903cb595e8f735fcc306a68f2bee150fce58a416` remains available under Apache License 2.0 on the preserved `1.x` line. See [LICENSE_HISTORY.md](LICENSE_HISTORY.md).
 
+> **Companion repository** · [wait-local-agent-packs](https://github.com/W-A-I-T/wait-local-agent-packs) contains optional, separately licensed extensions for WAIT Local Agent. The repository is private and requires access. You can run the core application without these packs. [Learn how packs work](docs/concepts/open-core-boundary.md).
+
 ## What is WAIT Local Agent?
 
 WAIT Local Agent is one local-first, governed AI runtime with **three primary
